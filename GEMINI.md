@@ -51,12 +51,12 @@ Gaya visual harus mencerminkan publikasi ilmiah dan komunitas riset yang bersih,
 Semua komponen antarmuka wajib dipecah secara modular di dalam direktori `src/components/`, bukan ditumpuk di dalam `App.jsx` atau satu file besar.
 
 Komponen inti yang harus tersedia secara terpisah:
-- `src/components/Navbar.jsx` — Bilah navigasi atas, pencarian (*Search*), dan aksi masuk (*Sign In*).
-- `src/components/Hero.jsx` — Tajuk pengantar platform / sorotan editorial utama.
+- `src/components/Navbar.jsx` — Bilah navigasi atas, pencarian, dan aksi masuk/daftar.
+- `src/components/HeroSection.jsx` — Tajuk pengantar platform, sorotan editorial utama, dan kartu akses cepat.
 - `src/components/PostCard.jsx` — Kartu artikel, opini, atau pembaruan riset.
-- `src/components/ResearcherCard.jsx` — Kartu profil peneliti beserta afiliasi, bidang riset, dan tombol *Follow*.
+- `src/components/ResearcherCard.jsx` — Kartu profil peneliti beserta afiliasi, bidang riset, dan tombol *Ikuti*.
 - `src/components/CommunityCard.jsx` — Kartu komunitas atau topik riset beserta ringkasan dan informasi anggota/aktivitas.
-- `src/components/Footer.jsx` — Bagian kaki halaman dengan informasi platform dan tautan navigasi pendukung.
+- `src/components/Footer.jsx` — Bagian kaki halaman dengan informasi platform, penyangkalan editorial, tautan legal, dan tombol lapor konten.
 
 Setiap komponen harus fokus pada satu tanggung jawab, bersih, mudah digunakan ulang (*reusable*), dan konsisten dengan token desain proyek.
 
@@ -64,8 +64,8 @@ Setiap komponen harus fokus pada satu tanggung jawab, bersih, mudah digunakan ul
 
 ## 6. Bahasa Antarmuka (UI)
 
-- Seluruh teks antarmuka, label, tombol, tajuk bagian, deskripsi, dan konten dummy harus konsisten menggunakan **Bahasa Indonesia** yang baku, natural, dan akademis.
-- **Pengecualian**: Istilah umum yang lazim digunakan pada antarmuka web modern diperbolehkan tetap memakai Bahasa Inggris, seperti `Search`, `Sign In`, dan `Follow`.
+- Seluruh teks antarmuka—termasuk menu navigasi, tombol, *placeholder*, label, tajuk bagian, kartu akses cepat, kategori, deskripsi, penyangkalan, dan konten dummy—**wajib 100% menggunakan Bahasa Indonesia** yang baku, natural, dan akademis (tanpa campuran istilah antarmuka berbahasa Inggris).
+- Pengecualian hanya berlaku untuk akronim merek platform (`IRC`) atau nama/istilah ilmiah spesifik yang memang tidak memiliki padanan baku.
 
 ---
 

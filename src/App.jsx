@@ -236,14 +236,14 @@ export default function App() {
                   Sedang Banyak Dibaca
                 </p>
                 <h2 className="mt-1 font-serif text-2xl font-bold text-slate-900">
-                  Currently Trending
+                  Sedang Tren
                 </h2>
               </div>
 
               <div
                 className="flex flex-wrap gap-2"
                 role="tablist"
-                aria-label="Filter kategori Currently Trending"
+                aria-label="Filter kategori Sedang Tren"
               >
                 {categories.map((category) => {
                   const isActive = trendingCategory === category;
@@ -299,7 +299,7 @@ export default function App() {
                   Publikasi &amp; Diskusi
                 </p>
                 <h2 className="mt-1 font-serif text-2xl font-bold text-slate-900">
-                  Latest Posts
+                  Tulisan Terbaru
                 </h2>
               </div>
 
@@ -322,7 +322,7 @@ export default function App() {
             <div
               className="flex flex-wrap gap-2"
               role="tablist"
-              aria-label="Filter kategori Latest Posts"
+              aria-label="Filter kategori Tulisan Terbaru"
             >
               {categories.map((category) => {
                 const isActive = latestCategory === category;
@@ -377,7 +377,7 @@ export default function App() {
                   Jejaring Peneliti Global
                 </p>
                 <h2 className="mt-1 font-serif text-2xl font-bold text-slate-900">
-                  Connect with the global research community
+                  Terhubung dengan Komunitas Peneliti Global
                 </h2>
               </div>
               <p className="text-xs text-slate-500">

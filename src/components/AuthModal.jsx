@@ -110,7 +110,7 @@ export default function AuthModal({
               id="auth-modal-title"
               className="font-serif text-lg font-bold text-slate-900"
             >
-              {mode === 'signin' ? 'Sign In ke IRC' : 'Register Akun Peneliti'}
+              {mode === 'signin' ? 'Masuk ke IRC' : 'Daftar Akun Peneliti'}
             </h2>
           </div>
 
@@ -137,7 +137,7 @@ export default function AuthModal({
                 : 'text-slate-600 hover:text-slate-900'
             }`}
           >
-            Sign In
+            Masuk
           </button>
           <button
             type="button"
@@ -151,7 +151,7 @@ export default function AuthModal({
                 : 'text-slate-600 hover:text-slate-900'
             }`}
           >
-            Register
+            Daftar
           </button>
         </div>
 
@@ -258,7 +258,7 @@ export default function AuthModal({
             type="submit"
             className="w-full border border-[#0F3D6E] bg-[#0F3D6E] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#0B2E54]"
           >
-            {mode === 'signin' ? 'Sign In' : 'Buat Akun Peneliti'}
+            {mode === 'signin' ? 'Masuk' : 'Buat Akun Peneliti'}
           </button>
 
           <div className="border-t border-slate-200 pt-4">

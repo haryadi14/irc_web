@@ -217,7 +217,7 @@ export default function Navbar({
                 IRC
               </span>
               <span className="whitespace-nowrap text-[11px] font-medium text-slate-500">
-                Research Communities
+                Komunitas Riset
               </span>
             </div>
           </a>
@@ -238,7 +238,7 @@ export default function Navbar({
                     : 'text-slate-600 hover:text-[#0F3D6E]'
                 }`}
               >
-                <span>All Communities</span>
+                <span>Semua Komunitas</span>
                 <ChevronDown
                   className={`h-3.5 w-3.5 shrink-0 transition-transform ${
                     communitiesOpen ? 'rotate-180' : ''
@@ -314,8 +314,8 @@ export default function Navbar({
                   if (hasQuery) setSearchDropdownOpen(true);
                 }}
                 onChange={(e) => handleSearchInput(e.target.value)}
-                placeholder="Search artikel..."
-                aria-label="Search"
+                placeholder="Cari artikel atau topik..."
+                aria-label="Cari artikel atau topik"
                 className="w-44 border border-slate-200 bg-slate-50 py-1.5 pl-8 pr-7 text-[13px] text-slate-800 placeholder:text-slate-400 focus:border-[#0F3D6E] focus:bg-white focus:outline-none md:w-52 xl:w-44"
               />
               {hasQuery && (
@@ -365,7 +365,7 @@ export default function Navbar({
                 onClick={() => onOpenAuth?.('register')}
                 className="hidden shrink-0 whitespace-nowrap border border-slate-300 bg-white px-3 py-1.5 text-[13px] font-medium text-slate-800 transition-colors hover:border-[#0F3D6E] hover:text-[#0F3D6E] sm:inline-flex"
               >
-                Register
+                Daftar
               </button>
 
               <button
@@ -373,7 +373,7 @@ export default function Navbar({
                 onClick={() => onOpenAuth?.('signin')}
                 className="hidden shrink-0 whitespace-nowrap border border-[#0F3D6E] bg-[#0F3D6E] px-3 py-1.5 text-[13px] font-medium text-white transition-colors hover:bg-[#0B2E54] sm:inline-flex"
               >
-                Sign In
+                Masuk
               </button>
             </>
           )}
@@ -439,8 +439,8 @@ export default function Navbar({
                     type="text"
                     value={searchQuery}
                     onChange={(e) => handleSearchInput(e.target.value)}
-                    placeholder="Search artikel, komunitas, peneliti..."
-                    aria-label="Search"
+                    placeholder="Cari artikel atau topik..."
+                    aria-label="Cari artikel atau topik"
                     className="w-full min-w-0 border border-slate-200 bg-slate-50 py-2 pl-9 pr-8 text-sm text-slate-800 placeholder:text-slate-400 focus:border-[#0F3D6E] focus:bg-white focus:outline-none"
                   />
                   {hasQuery && (
@@ -470,7 +470,7 @@ export default function Navbar({
                     aria-expanded={mobileCommunitiesOpen}
                     className="flex w-full items-center justify-between gap-2 py-3 text-left text-sm font-semibold text-[#0F3D6E]"
                   >
-                    <span>All Communities</span>
+                    <span>Semua Komunitas</span>
                     <ChevronDown
                       className={`h-4 w-4 shrink-0 transition-transform ${
                         mobileCommunitiesOpen ? 'rotate-180' : ''
@@ -575,7 +575,7 @@ export default function Navbar({
                       }}
                       className="whitespace-nowrap border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-800 transition-colors hover:border-[#0F3D6E] hover:text-[#0F3D6E]"
                     >
-                      Register
+                      Daftar
                     </button>
                     <button
                       type="button"
@@ -585,7 +585,7 @@ export default function Navbar({
                       }}
                       className="whitespace-nowrap border border-[#0F3D6E] bg-[#0F3D6E] px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-[#0B2E54]"
                     >
-                      Sign In
+                      Masuk
                     </button>
                   </div>
                 )}

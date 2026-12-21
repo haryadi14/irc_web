@@ -1,17 +1,16 @@
 export const navLinks = [
   { label: 'Beranda', href: '#beranda' },
-  { label: 'Currently Trending', href: '#trending' },
-  { label: 'Latest Posts', href: '#artikel' },
+  { label: 'Sedang Tren', href: '#trending' },
+  { label: 'Tulisan Terbaru', href: '#artikel' },
   { label: 'Peneliti', href: '#peneliti' },
   { label: 'Tentang IRC', href: '#tentang' },
 ];
 
 export const categories = [
   'Semua Topik',
-  'Behind the Paper',
-  'Spotlight',
-  'SDG Spotlight',
   'Di Balik Makalah',
+  'Sorotan Riset',
+  'Sorotan SDG',
   'Kesehatan Masyarakat',
   'Ilmu Lingkungan',
   'Kecerdasan Buatan',
@@ -19,10 +18,9 @@ export const categories = [
 ];
 
 export const submitTags = [
-  'Behind the Paper',
-  'Spotlight',
-  'SDG Spotlight',
   'Di Balik Makalah',
+  'Sorotan Riset',
+  'Sorotan SDG',
   'Kesehatan Masyarakat',
   'Ilmu Lingkungan',
   'Kecerdasan Buatan',
@@ -30,10 +28,9 @@ export const submitTags = [
 ];
 
 export const defaultThumbnailByCategory = {
-  'Behind the Paper': '/thumbnails/di-balik-makalah.svg',
-  Spotlight: '/thumbnails/ilmu-lingkungan.svg',
-  'SDG Spotlight': '/thumbnails/kesehatan-masyarakat.svg',
   'Di Balik Makalah': '/thumbnails/di-balik-makalah.svg',
+  'Sorotan Riset': '/thumbnails/ilmu-lingkungan.svg',
+  'Sorotan SDG': '/thumbnails/kesehatan-masyarakat.svg',
   'Kesehatan Masyarakat': '/thumbnails/kesehatan-masyarakat.svg',
   'Ilmu Lingkungan': '/thumbnails/ilmu-lingkungan.svg',
   'Kecerdasan Buatan': '/thumbnails/kecerdasan-buatan.svg',
@@ -59,7 +56,7 @@ export const heroData = {
   featuredLabel: 'Sorotan Editorial',
   featuredArticle: {
     id: 'featured-1',
-    category: 'SDG Spotlight',
+    category: 'Sorotan SDG',
     journal: 'Jurnal Konservasi & Kebijakan Tropis',
     thumbnail: '/thumbnails/ilmu-lingkungan.svg',
     thumbnailAlt: 'Ilustrasi kurva pemantauan ekologi tropis',
@@ -89,7 +86,7 @@ export const heroData = {
   quickAccessCards: [
     {
       id: 'activity-feed',
-      title: 'Activity Feed',
+      title: 'Linimasa Aktivitas',
       subtitle: 'Pembaruan Terkini',
       description:
         'Pantau artikel terbaru, catatan di balik makalah, dan diskusi riset lintas disiplin.',
@@ -99,7 +96,7 @@ export const heroData = {
     },
     {
       id: 'profile',
-      title: 'Profile',
+      title: 'Profil',
       subtitle: 'Direktori & Jejaring',
       description:
         'Kelola profil akademik Anda, publikasi terkait, dan daftar peneliti yang diikuti.',
@@ -109,7 +106,7 @@ export const heroData = {
     },
     {
       id: 'help-support',
-      title: 'Help & Support',
+      title: 'Bantuan & Panduan',
       subtitle: 'Panduan Editorial',
       description:
         'Pelajari panduan penulisan kontributor, etika publikasi, serta bantuan teknis platform.',
@@ -124,7 +121,7 @@ export const trendingPosts = [
   {
     id: 'trend-1',
     rank: 1,
-    category: 'Behind the Paper',
+    category: 'Di Balik Makalah',
     journal: 'IRC Metodologi & Uji Klinis',
     thumbnail: '/thumbnails/di-balik-makalah.svg',
     thumbnailAlt: 'Ilustrasi protokol uji klinis multisentra',
@@ -139,7 +136,7 @@ export const trendingPosts = [
     viewsCount: '2.410 pembaca',
     content: [
       'Ketika sebuah studi klinis melibatkan delapan rumah sakit rujukan di provinsi yang berbeda, tantangan terbesar bukanlah analisis statistik di tahap akhir, melainkan konsistensi pencatatan variabel dasar di lapangan.',
-      'Dalam tulisan Behind the Paper ini, kami membagikan catatan harian saat menyelaraskan definisi operasional antar-tim perawat peneliti, termasuk revisi formulir pelaporan elektronik yang sempat tertunda tiga bulan.',
+      'Dalam tulisan Di Balik Makalah ini, kami membagikan catatan harian saat menyelaraskan definisi operasional antar-tim perawat peneliti, termasuk revisi formulir pelaporan elektronik yang sempat tertunda tiga bulan.',
       'Dengan mempublikasikan protokol operasional lengkap sebelum rekrutmen pasien selesai, kelompok riset independen lain kini dapat mengevaluasi validitas eksternal studi kami secara transparan.',
     ],
     comments: [
@@ -178,7 +175,7 @@ export const trendingPosts = [
   {
     id: 'trend-3',
     rank: 3,
-    category: 'Spotlight',
+    category: 'Sorotan Riset',
     journal: 'Buletin Ekologi Laut Tropis',
     thumbnail: '/thumbnails/ilmu-lingkungan.svg',
     thumbnailAlt: 'Grafik suhu permukaan laut dan terumbu karang',
@@ -201,7 +198,7 @@ export const trendingPosts = [
   {
     id: 'trend-4',
     rank: 4,
-    category: 'SDG Spotlight',
+    category: 'Sorotan SDG',
     journal: 'Arsip Gizi & Kesehatan Populasi',
     thumbnail: '/thumbnails/kesehatan-masyarakat.svg',
     thumbnailAlt: 'Grafik indikator gizi anak usia sekolah',
@@ -398,7 +395,7 @@ export const posts = [
   },
   {
     id: 'post-6',
-    category: 'Behind the Paper',
+    category: 'Di Balik Makalah',
     journal: 'Sains Terbuka & Reproduksibilitas',
     thumbnail: '/thumbnails/di-balik-makalah.svg',
     thumbnailAlt: 'Ilustrasi dokumentasi kode analisis terbuka',
@@ -522,15 +519,15 @@ export const communities = [
 
 export const footerData = {
   brandDescription:
-    'IRC (Research Communities Platform) adalah ruang komunikasi ilmiah terbuka yang mempertemukan peneliti, penulis jurnal, dan komunitas disiplin ilmu.',
+    'IRC (Platform Komunitas Riset) adalah ruang komunikasi ilmiah terbuka yang mempertemukan peneliti, penulis jurnal, dan komunitas disiplin ilmu.',
   columns: [
     {
       title: 'Platform',
       links: [
-        { label: 'Currently Trending', href: '#trending' },
-        { label: 'Latest Posts', href: '#artikel' },
+        { label: 'Sedang Tren', href: '#trending' },
+        { label: 'Tulisan Terbaru', href: '#artikel' },
         { label: 'Direktori Komunitas', href: '#komunitas' },
-        { label: 'Connect with Researchers', href: '#peneliti' },
+        { label: 'Jejaring Peneliti Global', href: '#peneliti' },
       ],
     },
     {
@@ -551,8 +548,8 @@ export const footerData = {
     { label: 'Kebijakan Kuki', href: '#kuki' },
     { label: 'Aksesibilitas', href: '#aksesibilitas' },
   ],
-  reportButtonLabel: 'Report content',
+  reportButtonLabel: 'Laporkan konten',
   reportSuccessMessage:
     'Terima kasih. Tim moderasi editorial telah menerima pemberitahuan peninjauan konten Anda.',
-  copyright: '© 2026 IRC — Research Communities Platform. Seluruh hak cipta dilindungi.',
+  copyright: '© 2026 IRC — Platform Komunitas Riset. Seluruh hak cipta dilindungi.',
 };

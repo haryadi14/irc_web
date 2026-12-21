@@ -163,7 +163,7 @@ export default function SubmitPostModal({
                 Masuk untuk menerbitkan tulisan dengan identitas peneliti Anda
               </p>
               <p className="mt-1 text-xs leading-relaxed text-slate-600">
-                Anda perlu akun aktif sebelum mempublikasikan draf ke Latest Posts.
+                Anda perlu akun aktif sebelum menerbitkan draf ke Tulisan Terbaru.
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
                 <button
@@ -171,7 +171,7 @@ export default function SubmitPostModal({
                   onClick={onOpenAuth}
                   className="border border-[#0F3D6E] bg-[#0F3D6E] px-3.5 py-1.5 text-xs font-medium text-white transition-colors hover:bg-[#0B2E54]"
                 >
-                  Sign In / Register
+                  Masuk / Daftar
                 </button>
                 <button
                   type="button"
@@ -318,7 +318,7 @@ export default function SubmitPostModal({
                 type="submit"
                 className="border border-[#0F3D6E] bg-[#0F3D6E] px-5 py-2 text-xs font-medium text-white transition-colors hover:bg-[#0B2E54]"
               >
-                Terbitkan ke Latest Posts
+                Terbitkan ke Tulisan Terbaru
               </button>
             </div>
           </form>

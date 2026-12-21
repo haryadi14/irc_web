@@ -16,7 +16,7 @@ export default function Footer({ data }) {
                 <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
               </span>
               <span className="text-sm font-bold tracking-tight">
-                IRC — Research Communities Platform
+                IRC — Platform Komunitas Riset
               </span>
             </div>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-slate-600">
@@ -86,7 +86,7 @@ export default function Footer({ data }) {
               ) : (
                 <Flag className="h-3.5 w-3.5" aria-hidden="true" />
               )}
-              <span>{data.reportButtonLabel || 'Report content'}</span>
+              <span>{data.reportButtonLabel || 'Laporkan konten'}</span>
             </button>
             {reportSubmitted && data.reportSuccessMessage && (
               <p className="text-[11px] text-[#0F3D6E]" role="status">
