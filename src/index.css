@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-irc-navy: #0F3D6E;
+  --color-irc-navy-hover: #0B2E54;
+  --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Source Serif 4", "Merriweather", Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0f172a;
+    background-color: #ffffff;
+  }
+}
